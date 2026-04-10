@@ -1,0 +1,21 @@
+[project]
+name = "ttimes-pipeline"
+version = "0.1.0"
+description = "파일을 읽고 LLM 파이프라인으로 처리하는 노트북 프로젝트"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.15",
+    "langchain-openai>=1.1.12",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.2",
+    "striprtf>=0.0.29",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+]
